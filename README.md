@@ -1,0 +1,1 @@
+# tabela_verdade_IA
